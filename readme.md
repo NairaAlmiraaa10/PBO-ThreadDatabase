@@ -1,5 +1,10 @@
 # LUMINA – Studio Foto
 
+
+**Nama:** NAIRA ALMIRA  
+**NIM:** F1D02510085 
+**Materi:** Thread dan Database
+
 ## Deskripsi Project
 LUMINA merupakan database untuk sistem manajemen studio foto yang terdiri dari beberapa tabel dengan fungsi dan informasi yang berbeda. Pada project Java ini, aplikasi difokuskan pada pengelolaan data ruangan studio menggunakan Java Swing yang terhubung dengan database MySQL.
 
@@ -88,9 +93,6 @@ Tampilan aplikasi dibuat menggunakan Java Swing dengan form input, tombol CRUD, 
 
 ---
 
-**Nama:** NAIRA ALMIRA  
-**NIM:** F1D02510085 
-**Materi:** Thread dan Database
 ## Dokumentasi Aplikasi
 
 ### 1. Tampilan Tambah Data
