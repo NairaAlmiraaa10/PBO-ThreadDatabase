@@ -88,6 +88,6 @@ Tampilan aplikasi dibuat menggunakan Java Swing dengan form input, tombol CRUD, 
 
 ---
 
-**Project:** LUMINA – Studio Foto  
-**Mata Kuliah:** Pemrograman Java  
+**Nama:** NAIRA ALMIRA  
+**NIM:** F1D02510085 
 **Materi:** Thread dan Database
