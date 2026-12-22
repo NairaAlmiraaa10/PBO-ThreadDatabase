@@ -91,3 +91,22 @@ Tampilan aplikasi dibuat menggunakan Java Swing dengan form input, tombol CRUD, 
 **Nama:** NAIRA ALMIRA  
 **NIM:** F1D02510085 
 **Materi:** Thread dan Database
+## Dokumentasi Aplikasi
+
+### 1. Tampilan Tambah Data
+Screenshot berikut menunjukkan proses penambahan data ruangan studio melalui form aplikasi.
+
+<img width="728" height="422" alt="Screenshot 2026-12-22 193018" src="https://github.com/user-attachments/assets/8b610e6e-9818-4d22-8ffc-1e907e34db37" />
+
+
+### 2. Tampilan Hapus Data
+Screenshot berikut menunjukkan proses penghapusan data ruangan studio melalui aplikasi.
+
+<img width="671" height="413" alt="Screenshot 2026-12-22 193039" src="https://github.com/user-attachments/assets/5427a075-e79d-4bb0-bf1a-ba88ac1990b0" />
+
+
+### 3. Tampilan Hapus Data
+Screenshot berikut menunjukkan proses mengubah informasi ruangan studio yang sudah tersimpan di database.
+
+<img width="683" height="384" alt="Screenshot 2026-12-22 193107" src="https://github.com/user-attachments/assets/489829c7-0cea-4a6d-8dcf-459add0323e2" />
+
